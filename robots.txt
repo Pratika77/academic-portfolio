@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://pratika-khatiwada.com.np/sitemap.xml
